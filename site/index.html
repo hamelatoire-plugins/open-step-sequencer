@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Step Sequencer: a free MIDI step sequencer plugin</title>
+  <meta name="description" content="A free, open-source MIDI step sequencer plugin synced to your DAW, in VST3 and CLAP formats for Windows, macOS and Linux, and as an Audio Unit MIDI FX on macOS.">
+  <meta property="og:title" content="Open Step Sequencer">
+  <meta property="og:description" content="A free, open-source MIDI step sequencer plugin synced to your DAW, in VST3 and CLAP formats for Windows, macOS and Linux, and as an Audio Unit MIDI FX on macOS.">
+  <meta property="og:image" content="screenshots/plugin.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Open Step Sequencer</a>
+    <nav>
+      <a class="hub" href="https://hamelatoire-plugins.github.io/">&larr; All plugins</a>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="https://github.com/hamelatoire-plugins/open-step-sequencer">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <h1>Open Step Sequencer</h1>
+        <p class="lede">A free MIDI step sequencer for your DAW. Draw a pattern of notes,
+          lengths, velocities, chances, ratchets and ties, give each lane its own length, and it
+          plays your synth in time with the song.</p>
+        <ul class="tags">
+          <li>VST3</li>
+          <li>CLAP</li>
+          <li>Audio Unit</li>
+          <li>Windows</li>
+          <li>macOS</li>
+          <li>Linux</li>
+          <li>Free and open source (GPL)</li>
+        </ul>
+        <div class="actions">
+          <a class="button primary" href="#download">Download</a>
+          <a class="button" href="https://github.com/hamelatoire-plugins/open-step-sequencer">Source on GitHub</a>
+        </div>
+      </div>
+      <figure class="shot">
+        <img src="screenshots/plugin.png" width="1624" height="902"
+             alt="Open Step Sequencer playing a 16-step pattern: the pattern slots and settings along the top, the lanes and their lengths on the left, and the steps, pitch and tie rows with the playhead">
+        <figcaption>A 16-step pattern, with the pitch lane open and the playhead on step 10</figcaption>
+      </figure>
+    </div>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>What it does</h2>
+        <p class="sub">Plays a pattern in time with your song, and never leaves a note hanging.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Locked to the host</h3>
+            <p>Starts and stops with your DAW, plays from wherever the song is, and follows loops,
+              jumps and tempo changes, with every note on its exact sample.</p>
+          </div>
+          <div class="card">
+            <h3>1 to 64 steps</h3>
+            <p>At 1/4 to 1/32, straight, triplet or dotted, with swing from straight to a heavy
+              shuffle.</p>
+          </div>
+          <div class="card">
+            <h3>A lane for everything</h3>
+            <p>Steps, pitch, velocity, gate, chance, ratchet and tie, each drawn as its own row of
+              steps.</p>
+          </div>
+          <div class="card">
+            <h3>Polymetric</h3>
+            <p>Every lane has its own length, so a 7-step melody over a 16-step rhythm takes 112
+              steps to repeat.</p>
+          </div>
+          <div class="card">
+            <h3>Always in key</h3>
+            <p>Pitches snap to a scale on the root you choose: major, minor, the modes,
+              pentatonics or blues.</p>
+          </div>
+          <div class="card">
+            <h3>Chance you can bounce</h3>
+            <p>Steps can play some of the time. A seed decides which, so the song plays the same
+              way every time.</p>
+          </div>
+          <div class="card">
+            <h3>Forward, reverse, ping-pong, random</h3>
+            <p>Four directions, with eight pattern slots you can switch by automation.</p>
+          </div>
+          <div class="card">
+            <h3>Play it from a keyboard</h3>
+            <p>Incoming notes transpose the pattern, and MIDI thru passes them on. Randomize, clear
+              and shift any lane.</p>
+          </div>
+          <div class="card">
+            <h3>Free, for good</h3>
+            <p>Licensed GPL-3.0-or-later. Read it, build it, change it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formats">
+      <div class="wrap">
+        <h2>Formats</h2>
+        <p class="sub">All three formats run the same sequencer. Its MIDI output plays a synth on the same or another track.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>VST3</h3>
+            <p>For most DAWs: Ableton Live, Cubase, Studio One, Reaper, FL Studio, Bitwig and more.</p>
+          </div>
+          <div class="card">
+            <h3>CLAP</h3>
+            <p>For DAWs with CLAP support, such as Bitwig, Reaper and Studio One.</p>
+          </div>
+          <div class="card">
+            <h3>Audio Unit</h3>
+            <p>For Logic Pro on macOS, in the MIDI FX slot of a software instrument track.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="wrap">
+        <h2>Download</h2>
+        <p class="sub">Every download comes from the
+          <a href="https://github.com/hamelatoire-plugins/open-step-sequencer/releases/latest">latest release on GitHub</a>.</p>
+
+        <!--
+          Each link with data-asset points at releases/latest/download/<asset>, so it works with
+          no script. download.js checks the latest release: if there isn't one, the links fall
+          back to the releases page; if there is, links to files it doesn't have are hidden, and
+          links with data-asset-pattern (file names that carry the version) are filled in.
+          A link with data-fallback stays, pointing at the latest release page, when the file
+          isn't found.
+        -->
+        <div class="grid">
+          <div class="card platform">
+            <h3>Windows <small>64-bit</small></h3>
+            <ul class="files">
+              <li>
+                <a data-asset-pattern="-windows-setup\.exe$" data-fallback
+                   href="https://github.com/hamelatoire-plugins/open-step-sequencer/releases/latest">
+                  <strong>Installer</strong><span>Installs the VST3 and CLAP plugins</span></a>
+              </li>
+              <li>
+                <a data-asset="open-step-sequencer-plugins-windows.zip"
+                   href="https://github.com/hamelatoire-plugins/open-step-sequencer/releases/latest/download/open-step-sequencer-plugins-windows.zip">
+                  <strong>VST3 and CLAP</strong><span>open-step-sequencer-plugins-windows.zip</span></a>
+              </li>
+            </ul>
+          </div>
+          <div class="card platform">
+            <h3>macOS <small>Apple Silicon and Intel</small></h3>
+            <ul class="files">
+              <li>
+                <a data-asset="open-step-sequencer-plugins-macos-universal.zip"
+                   href="https://github.com/hamelatoire-plugins/open-step-sequencer/releases/latest/download/open-step-sequencer-plugins-macos-universal.zip">
+                  <strong>VST3, CLAP and Audio Unit</strong><span>open-step-sequencer-plugins-macos-universal.zip</span></a>
+              </li>
+            </ul>
+          </div>
+          <div class="card platform">
+            <h3>Linux <small>x86-64</small></h3>
+            <ul class="files">
+              <li>
+                <a data-asset="open-step-sequencer-plugins-linux.zip"
+                   href="https://github.com/hamelatoire-plugins/open-step-sequencer/releases/latest/download/open-step-sequencer-plugins-linux.zip">
+                  <strong>VST3 and CLAP</strong><span>open-step-sequencer-plugins-linux.zip</span></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="release-note" id="release-note">Can't find your file? See
+          <a href="https://github.com/hamelatoire-plugins/open-step-sequencer/releases">all releases</a>.</p>
+
+        <div class="install">
+          <h3>Installing the plugins</h3>
+          <p>On Windows, the installer puts the plugins in the right folders for you. Otherwise,
+            unzip and copy the <code>.vst3</code> and <code>.clap</code> bundles into your plugin
+            folders, then rescan plugins in your DAW. On macOS, the Audio Unit
+            (<code>.component</code>) goes in <code>~/Library/Audio/Plug-Ins/Components</code>.</p>
+          <table>
+            <thead>
+              <tr><th>System</th><th>VST3</th><th>CLAP</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Windows</td><td><code>C:\Program Files\Common Files\VST3</code></td><td><code>C:\Program Files\Common Files\CLAP</code></td></tr>
+              <tr><td>macOS</td><td><code>~/Library/Audio/Plug-Ins/VST3</code></td><td><code>~/Library/Audio/Plug-Ins/CLAP</code></td></tr>
+              <tr><td>Linux</td><td><code>~/.vst3</code></td><td><code>~/.clap</code></td></tr>
+            </tbody>
+          </table>
+          <p>The macOS builds aren't signed, so macOS blocks them at first. After copying them,
+            clear the quarantine flag with <code>xattr -dr com.apple.quarantine</code> on each
+            bundle.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Open Step Sequencer is free software under the
+      <a href="https://github.com/hamelatoire-plugins/open-step-sequencer/blob/main/COPYING">GPL-3.0-or-later</a>.
+      Source, issues and build instructions are on
+      <a href="https://github.com/hamelatoire-plugins/open-step-sequencer">GitHub</a>.
+      It's one of the free <a href="https://hamelatoire-plugins.github.io/">Hamelatoire audio plugins</a>.
+      VST is a trademark of Steinberg Media Technologies GmbH.
+    </div>
+  </footer>
+
+  <script src="download.js" defer></script>
+</body>
+</html>
