@@ -18,6 +18,7 @@ Check changes to the editor in a host or the standalone (`--backend dummy` plays
 - `src/pattern.rs`: lanes, `PatternData`, the atomic `PatternBank` and its saved format (ADR 0004), and the Randomize, Clear and Shift tools.
 - `src/lib.rs`: parameters, MIDI in (transpose and thru, ADR 0009), MIDI out, the plugin type (ADR 0006) and what the editor reads. `src/editor.rs`: the window.
 - `src/scale.rs`: scales and quantizing. `src/notes.rs`: note names.
+- `installer/`: the Windows wizard (`windows/`, ADR 0012), the macOS package (`macos/`, ADR 0014) and the Linux packages (`linux/build.sh`: .deb, .rpm and Arch, system-wide, ADR 0015).
 
 ## Rules the code depends on
 
@@ -25,7 +26,7 @@ Check changes to the editor in a host or the standalone (`--backend dummy` plays
 - **No hanging notes** (ADR 0005): every note-on must go through `Sequencer::play`, which records it until its note-off. Any new way for playback to stop or move (a new parameter, a new transport case) must release the sounding notes. `assert_no_hanging_notes` in the tests checks the balance; use it in new tests.
 - **Timing comes from the song position** (ADR 0003): don't add a sample counter that runs on its own. The exact-sample test covers several sample rates, tempos, rates and block sizes; keep it passing.
 - **Chance is deterministic** (ADR 0007): randomness on the audio thread comes from `hash(seed, step, purpose)`, never from a generator that advances or from the clock.
-- **Saved identities are permanent:** hosts save the parameter `#[id]`s, the enum variant `#[id]`s, the `#[persist = "patterns"]` key and its format (add fields, don't rename them), `CLAP_ID`, `VST3_CLASS_ID`, the AU's type, manufacturer and subtype codes in `au/CMakeLists.txt` (ADR 0013), the installer's `AppId` (ADR 0012) and the macOS package identifiers (ADR 0014). Renaming one breaks every saved session or install, so add new ones beside the old ones.
+- **Saved identities are permanent:** hosts save the parameter `#[id]`s, the enum variant `#[id]`s, the `#[persist = "patterns"]` key and its format (add fields, don't rename them), `CLAP_ID`, `VST3_CLASS_ID`, the AU's type, manufacturer and subtype codes in `au/CMakeLists.txt` (ADR 0013), the installer's `AppId` (ADR 0012), the macOS package identifiers (ADR 0014) and the Linux package names (ADR 0015). Renaming one breaks every saved session or install, so add new ones beside the old ones.
 - **GPL-3.0-or-later:** the project's licence (ADR 0002). A new dependency needs a GPL-compatible licence.
 
 ## Pull requests
